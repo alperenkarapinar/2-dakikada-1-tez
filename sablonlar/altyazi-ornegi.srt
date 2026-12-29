@@ -1,0 +1,12 @@
+1
+00:00:01,000 --> 00:00:04,200
+Duvarda bir gölge vardı.
+
+2
+00:00:05,000 --> 00:00:08,600
+Ona hakikat dedik.
+
+3
+00:01:52,000 --> 00:01:57,500
+Kuş hiç var olmadı.
+Ama hepimiz onu gördük.

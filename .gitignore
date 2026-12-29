@@ -1,0 +1,9 @@
+# Video, ses ve kaynak dosyaları depoya girmez
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.flac
+*.blend
+*.blend1
+renders/
